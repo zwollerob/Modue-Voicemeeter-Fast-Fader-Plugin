@@ -1,0 +1,45 @@
+{
+  "$schema": "https://api.modue.com/api/v1/plugin-manifest-schema",
+  "name": "voicemeeter-fast-faders",
+  "version": "0.2.2",
+  "displayName": "Voicemeeter Fast Faders",
+  "description": "Low-latency Banana gain control, native LED gradients and optional automatic audio visualizer.",
+  "author": "Fast Faders",
+  "license": "ISC",
+  "keywords": [
+    "voicemeeter",
+    "banana",
+    "fader",
+    "volume",
+    "modue",
+    "motorized-fader",
+    "audio-visualizer",
+    "windows"
+  ],
+  "icon": "assets/icon.png",
+  "main": "dist/index.js",
+  "type": "commonjs",
+  "os": [
+    "win32"
+  ],
+  "files": [
+    "dist",
+    "helpers",
+    "assets",
+    "tests",
+    "README.md",
+    "README-NL.md",
+    "LICENSE",
+    "CHANGELOG.md"
+  ],
+  "modue": {
+    "sdk": "2.0",
+    "permissions": [
+      "childProcess",
+      "filesystem"
+    ]
+  },
+  "scripts": {
+    "test": "node --test tests/*.test.cjs"
+  }
+}
