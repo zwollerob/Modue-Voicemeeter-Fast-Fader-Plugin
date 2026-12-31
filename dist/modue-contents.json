@@ -1,0 +1,166 @@
+{
+  "widgets": [
+    {
+      "name": "Hardware Input 1 Fast Fader",
+      "widgetType": "slider"
+    },
+    {
+      "name": "Hardware Input 2 Fast Fader",
+      "widgetType": "slider"
+    },
+    {
+      "name": "Hardware Input 3 Fast Fader",
+      "widgetType": "slider"
+    },
+    {
+      "name": "Voicemeeter VAIO Fast Fader",
+      "widgetType": "slider"
+    },
+    {
+      "name": "Voicemeeter AUX Fast Fader",
+      "widgetType": "slider"
+    },
+    {
+      "name": "Hardware OUT A1 Fast Fader",
+      "widgetType": "slider"
+    },
+    {
+      "name": "Hardware OUT A2 Fast Fader",
+      "widgetType": "slider"
+    },
+    {
+      "name": "Hardware OUT A3 Fast Fader",
+      "widgetType": "slider"
+    },
+    {
+      "name": "Virtual OUT B1 Fast Fader",
+      "widgetType": "slider"
+    },
+    {
+      "name": "Virtual OUT B2 Fast Fader",
+      "widgetType": "slider"
+    },
+    {
+      "name": "Hardware Input 1 Gain LEDs",
+      "widgetType": "ledCluster"
+    },
+    {
+      "name": "Hardware Input 2 Gain LEDs",
+      "widgetType": "ledCluster"
+    },
+    {
+      "name": "Hardware Input 3 Gain LEDs",
+      "widgetType": "ledCluster"
+    },
+    {
+      "name": "Voicemeeter VAIO Gain LEDs",
+      "widgetType": "ledCluster"
+    },
+    {
+      "name": "Voicemeeter AUX Gain LEDs",
+      "widgetType": "ledCluster"
+    },
+    {
+      "name": "Hardware OUT A1 Gain LEDs",
+      "widgetType": "ledCluster"
+    },
+    {
+      "name": "Hardware OUT A2 Gain LEDs",
+      "widgetType": "ledCluster"
+    },
+    {
+      "name": "Hardware OUT A3 Gain LEDs",
+      "widgetType": "ledCluster"
+    },
+    {
+      "name": "Virtual OUT B1 Gain LEDs",
+      "widgetType": "ledCluster"
+    },
+    {
+      "name": "Virtual OUT B2 Gain LEDs",
+      "widgetType": "ledCluster"
+    },
+    {
+      "name": "Output Bus Fast Fader",
+      "widgetType": "slider"
+    },
+    {
+      "name": "Output Bus Gain LEDs",
+      "widgetType": "ledCluster"
+    }
+  ],
+  "widgetGroups": {
+    "ledKeyLedGroups": [],
+    "ledSlideLedGroups": [
+      {
+        "name": "Output Bus Fast Fader",
+        "leftLedWidgetName": "Output Bus Gain LEDs",
+        "slideWidgetName": "Output Bus Fast Fader",
+        "rightLedWidgetName": "Output Bus Gain LEDs"
+      },
+      {
+        "name": "Hardware Input 1 Fast Fader",
+        "leftLedWidgetName": "Hardware Input 1 Gain LEDs",
+        "slideWidgetName": "Hardware Input 1 Fast Fader",
+        "rightLedWidgetName": "Hardware Input 1 Gain LEDs",
+        "default": true
+      },
+      {
+        "name": "Hardware Input 2 Fast Fader",
+        "leftLedWidgetName": "Hardware Input 2 Gain LEDs",
+        "slideWidgetName": "Hardware Input 2 Fast Fader",
+        "rightLedWidgetName": "Hardware Input 2 Gain LEDs"
+      },
+      {
+        "name": "Hardware Input 3 Fast Fader",
+        "leftLedWidgetName": "Hardware Input 3 Gain LEDs",
+        "slideWidgetName": "Hardware Input 3 Fast Fader",
+        "rightLedWidgetName": "Hardware Input 3 Gain LEDs"
+      },
+      {
+        "name": "Voicemeeter VAIO Fast Fader",
+        "leftLedWidgetName": "Voicemeeter VAIO Gain LEDs",
+        "slideWidgetName": "Voicemeeter VAIO Fast Fader",
+        "rightLedWidgetName": "Voicemeeter VAIO Gain LEDs"
+      },
+      {
+        "name": "Voicemeeter AUX Fast Fader",
+        "leftLedWidgetName": "Voicemeeter AUX Gain LEDs",
+        "slideWidgetName": "Voicemeeter AUX Fast Fader",
+        "rightLedWidgetName": "Voicemeeter AUX Gain LEDs"
+      },
+      {
+        "name": "Hardware OUT A1 Fast Fader",
+        "leftLedWidgetName": "Hardware OUT A1 Gain LEDs",
+        "slideWidgetName": "Hardware OUT A1 Fast Fader",
+        "rightLedWidgetName": "Hardware OUT A1 Gain LEDs"
+      },
+      {
+        "name": "Hardware OUT A2 Fast Fader",
+        "leftLedWidgetName": "Hardware OUT A2 Gain LEDs",
+        "slideWidgetName": "Hardware OUT A2 Fast Fader",
+        "rightLedWidgetName": "Hardware OUT A2 Gain LEDs"
+      },
+      {
+        "name": "Hardware OUT A3 Fast Fader",
+        "leftLedWidgetName": "Hardware OUT A3 Gain LEDs",
+        "slideWidgetName": "Hardware OUT A3 Fast Fader",
+        "rightLedWidgetName": "Hardware OUT A3 Gain LEDs"
+      },
+      {
+        "name": "Virtual OUT B1 Fast Fader",
+        "leftLedWidgetName": "Virtual OUT B1 Gain LEDs",
+        "slideWidgetName": "Virtual OUT B1 Fast Fader",
+        "rightLedWidgetName": "Virtual OUT B1 Gain LEDs"
+      },
+      {
+        "name": "Virtual OUT B2 Fast Fader",
+        "leftLedWidgetName": "Virtual OUT B2 Gain LEDs",
+        "slideWidgetName": "Virtual OUT B2 Fast Fader",
+        "rightLedWidgetName": "Virtual OUT B2 Gain LEDs"
+      }
+    ],
+    "ledKnobKeyGroups": []
+  },
+  "i18n": {}
+}
